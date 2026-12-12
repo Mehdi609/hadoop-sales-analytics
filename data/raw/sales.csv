@@ -1,0 +1,11 @@
+id,product,city,quantity,unit_price
+1,Laptop,Casablanca,2,8000
+2,Phone,Rabat,3,4000
+3,Laptop,Marrakech,1,8000
+4,Keyboard,Casablanca,5,300
+5,Phone,Casablanca,2,4000
+6,Mouse,Tanger,4,150
+7,Laptop,Rabat,2,8000
+8,Mouse,Casablanca,10,150
+9,Keyboard,Marrakech,3,300
+10,Phone,Tanger,4,4000
